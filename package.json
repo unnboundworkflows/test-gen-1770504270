@@ -1,0 +1,36 @@
+{
+  "name": "unnbound-workflow-template",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx --yes tsx src/index.ts | pino-pretty -m message -i logId,environment,workflowId,workflowUrl,serviceId",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "UNLICENSED",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cron": "^3.1.7",
+    "csv": "^6.3.11",
+    "date-fns": "^3.6.0",
+    "i18n-iso-countries": "^7.14.0",
+    "pg": "^8.16.0",
+    "resend": "^4.5.1",
+    "unnbound-events": "2.0.17",
+    "unnbound-logger-sdk": "3.0.34",
+    "unnbound-sftp-sdk": "1.0.21",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.24",
+    "@types/pg": "^8.15.4",
+    "@types/xml2js": "^0.4.14",
+    "pino-pretty": "^13.1.1",
+    "typescript": "^5.8.3"
+  }
+}
